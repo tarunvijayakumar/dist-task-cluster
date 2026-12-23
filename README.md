@@ -21,3 +21,10 @@ A fault-tolerant distributed task execution system built with **FastAPI**, **SQL
    `curl -X POST http://127.0.0.1:8000/tasks -H "Content-Type: application/json" -d "{\"payload\":\"scan-subnet-10.0.0.0/24\",\"idempotency_key\":\"job-001\"}"`
 5. Inspect cluster status:
    `curl http://127.0.0.1:8000/cluster/status`
+
+
+
+Drive Link:
+
+
+https://drive.google.com/drive/folders/1YdiOXdL4HlOfj5a9sgscT57dzuzMrUyZ?usp=sharing
